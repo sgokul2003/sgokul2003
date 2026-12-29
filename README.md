@@ -1,4 +1,37 @@
-## Hi there 👋
+# Hi, I'm Gokul S 👋
+
+### Full Stack Developer | Web Developer | Software Developer
+
+I'm a passionate developer who enjoys building modern, responsive, and user-friendly websites and web applications.
+
+- 🌱 Currently improving my full-stack development skills.
+- 💻 Interested in Web Development and Software Development.
+- 🚀 Building creative and responsive web projects.
+- 🎯 Focused on writing clean and maintainable code.
+
+### 🛠️ Technical Skills
+
+- **Frontend:** HTML5, CSS3, JavaScript, React.js
+- **Backend:** Java, Spring Boot, PHP
+- **Database:** MySQL, SQL
+- **Tools:** Git, GitHub, VS Code
+
+### 🚀 Featured Projects
+
+| Project | Description | Technologies |
+|---|---|---|
+| Project 1 | Responsive Business Website | HTML, CSS, JS |
+| Project 2 | Cab Booking Website | PHP, MySQL |
+| Project 3 | Supermarket Management System | PHP, MySQL |
+| Project 4 | E-commerce Application | React, Spring Boot, SQL |
+
+### 📫 Connect With Me
+
+- LinkedIn: https://linkedin.com/in/gokul1408
+- GitHub: https://github.com/sgokul2003
+
+---
+⭐ Thanks for visiting my GitHub profile!
 
 <!--
 **sgokul2003/sgokul2003** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
