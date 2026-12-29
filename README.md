@@ -25,15 +25,40 @@ I'm a passionate developer who enjoys building modern, responsive, and user-frie
 
 
 
-## 🌐 My Website Projects
+
+# 🌐 My Web Development Projects
+
+I design and develop modern, responsive and user-friendly websites for different business domains.
+
+## 🚀 Featured Projects
 
 ### 1. Mental Health Specialist
+A professional healthcare website designed to present mental health services and information.
 
-A professional website project.
+- Status: Live
+- Live Demo: https://mentalhealthspecialist.co.in/
 
-- **Live Website:** https://mentalhealthspecialist.co.in/
-- **Status:** Live
-- **Category:** Website Development
+### 2. Patidar Tiles
+A business website developed to showcase tile products and business information.
+
+- Status: Live
+- Live Demo: https://wizroi.com/patidartiles/
+
+### 3. Oasis Pets
+A pet-related business website designed to showcase services and information.
+
+- Status: Live
+- Live Demo: https://wizroi.com/Oasis-Pets/
+
+---
+
+## 👨‍💻 About My Work
+
+I enjoy creating professional websites with modern layouts,
+responsive designs and user-friendly interfaces.
+
+Each project represents my practical web development experience.
+
 
 
 ### 📫 Connect With Me
