@@ -22,8 +22,19 @@ I'm a passionate developer who enjoys building modern, responsive, and user-frie
 |---|---|---|
 | Project 1 | Responsive Business Website | HTML, CSS, JS |
 | Project 2 | Cab Booking Website | PHP, MySQL |
-| Project 3 | Supermarket Management System | PHP, MySQL |
-| Project 4 | E-commerce Application | React, Spring Boot, SQL |
+
+
+
+## 🌐 My Website Projects
+
+### 1. Mental Health Specialist
+
+A professional website project.
+
+- **Live Website:** https://mentalhealthspecialist.co.in/
+- **Status:** Live
+- **Category:** Website Development
+
 
 ### 📫 Connect With Me
 
